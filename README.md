@@ -2,7 +2,12 @@
 <br/>
 <p>A simple and fun mobile app built using React Native (Expo) that displays random dad jokes.</p>
 
-<h3>📦 Project Structure</h3><br/>
+
+https://github.com/user-attachments/assets/e7628264-e28e-4d4e-83cb-de8bf19ef4da
+
+
+<br/>
+<h3>📦 Project Structure</h3>
 <hr/>
 dad-jokes/ <br/>
   ├── App.js <br/>
