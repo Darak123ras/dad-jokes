@@ -1,0 +1,23 @@
+// src/data/jokes.js
+export const jokes = [
+  "Why don’t eggs tell jokes? They’d crack each other up.",
+  "I don't trust stairs. They're always up to something.",
+  "Why did the scarecrow win an award? Because he was outstanding in his field.",
+  "How does a penguin build its house? Igloos it together.",
+  "I'm afraid for the calendar. Its days are numbered.",
+  "How do you catch a squirrel? Climb a tree and act like a nut!",
+  "I told my wife she should embrace her mistakes. She gave me a hug.",
+  "Why don’t scientists trust atoms? Because they make up everything!",
+  "What do you call fake spaghetti? An impasta!",
+  "Why did the bicycle fall over? Because it was two-tired!",
+  "What did the big flower say to the little flower? \"Hi, bud!\"",
+    "Why did the math book look sad? Because it had too many problems.",
+    "What do you call a snowman with a six-pack? An abdominal snowman!",
+    "Why can't your nose be 12 inches long? Because then it would be a foot!",
+    "What do you call cheese that isn't yours? Nacho cheese.",
+    "Why did the coffee file a police report? It got mugged!",
+    "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+    "What do you call a bear with no teeth? A gummy bear!",
+    "Why did the tomato turn red? Because it saw the salad dressing!",
+    "How do you organize a space party? You planet.",
+];
