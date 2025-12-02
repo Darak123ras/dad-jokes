@@ -30,8 +30,8 @@ Make sure you have Node installed (recommended LTS version):
 Expo is already included in your project, so no global installation needed.
 
 3. Clone the Repository
-git clone https://github.com/YOUR-USERNAME/dad-jokes-app.git
-cd dad-jokes-app
+git clone https://github.com/Darak123ras/dad-jokes
+cd dad-jokes
 
 4. Install Dependencies
 npm install
